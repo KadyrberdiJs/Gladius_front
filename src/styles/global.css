@@ -1,0 +1,103 @@
+/* src/styles/global.css */
+@import './variables.css';
+@import './reset.css';
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--color-text-primary);
+}
+
+/* Loro Piana Style Typography Rules */
+.title-hero {
+  font-size: var(--text-3xl);
+}
+@media (min-width: 1024px) {
+  .title-hero {
+    font-size: var(--text-hero);
+  }
+}
+
+.title-page {
+  font-size: var(--text-2xl);
+  text-align: center;
+}
+
+.title-section {
+  font-size: var(--text-xl);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-caption {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+}
+
+/* Base Spacing & Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 var(--space-lg);
+  }
+}
+
+.section-spacing {
+  padding: var(--space-xl) 0;
+}
+@media (min-width: 1024px) {
+  .section-spacing {
+    padding: var(--space-2xl) 0;
+  }
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--color-border);
+  width: 100%;
+  margin: var(--space-md) 0;
+}
+
+/* Smooth Skeleton Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: var(--color-bg-alt);
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-alt) 25%,
+    var(--color-border) 50%,
+    var(--color-bg-alt) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 2px;
+}

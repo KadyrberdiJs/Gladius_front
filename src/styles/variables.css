@@ -1,0 +1,46 @@
+/* Import in index.html or via @import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+  /* --- Primary --- */
+  --color-bg:           #F7F5F1;    /* Warm cream — page background */
+  --color-bg-alt:       #F3F0EB;    /* Slightly darker cream — sections */
+  --color-bg-card:      #FFFFFF;    /* Pure white — cards, modals */
+
+  /* --- Text --- */
+  --color-text-primary: #1A1A1A;    /* Near-black — headings, body */
+  --color-text-muted:   #6B6B6B;    /* Mid-gray — secondary text */
+  --color-text-light:   #9A9A9A;    /* Light gray — captions */
+
+  /* --- Accent (Brand) --- */
+  --color-accent:       #9D5248;    /* Loro Piana-inspired terracotta/burgundy */
+  --color-accent-hover: #7A3F37;    /* Darker on hover */
+  --color-accent-light: #C5A992;    /* Soft gold-brown — dividers, icons */
+
+  /* --- Functional --- */
+  --color-border:       #E5E0D8;    /* Warm gray borders */
+  --color-discount:     #8B6914;    /* Muted gold for sale badges */
+  --color-error:        #C44B3F;    /* Subtle red for errors */
+  --color-success:      #4A7C59;    /* Muted green for success */
+
+  /* --- Typography --- */
+  --font-heading:  'Playfair Display', Georgia, serif;
+  --font-body:     'Inter', -apple-system, sans-serif;
+
+  --text-xs:   0.75rem;    /* 12px — tiny labels */
+  --text-sm:   0.8125rem;  /* 13px — captions */
+  --text-base: 0.9375rem;  /* 15px — body */
+  --text-lg:   1.125rem;   /* 18px — subheadings */
+  --text-xl:   1.5rem;     /* 24px — section titles */
+  --text-2xl:  2rem;       /* 32px — page titles */
+  --text-3xl:  2.75rem;    /* 44px — hero titles */
+  --text-hero: 3.5rem;     /* 56px — billboard desktop */
+
+  /* --- Spacing --- */
+  --space-xs:  0.5rem;   /* 8px */
+  --space-sm:  1rem;     /* 16px */
+  --space-md:  1.5rem;   /* 24px */
+  --space-lg:  3rem;     /* 48px */
+  --space-xl:  5rem;     /* 80px */
+  --space-2xl: 8rem;     /* 128px */
+}

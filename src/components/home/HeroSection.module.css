@@ -1,0 +1,101 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.imageContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: var(--space-xl);
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-muted);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.description {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.link {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-accent);
+  margin-top: var(--space-md);
+  font-weight: 500;
+}
+
+.skeleton {
+  height: 100vh;
+  background-color: var(--color-bg-alt);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    flex-direction: column;
+  }
+  
+  .imageContainer {
+    position: relative;
+    height: 60vh;
+  }
+  
+  .card {
+    position: relative;
+    max-width: 100%;
+    margin-top: 0;
+    padding: var(--space-lg) var(--space-md);
+    background-color: var(--color-bg);
+  }
+  
+  .title {
+    font-size: var(--text-2xl);
+  }
+}
